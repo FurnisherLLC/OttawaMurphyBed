@@ -79,6 +79,15 @@ const faqSchema = faq ? {
 
   <!-- Structured Data: FAQ -->
   {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-20SRMGQGF1"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-20SRMGQGF1');
+    </script>
 </head>
 <body>
   <Nav />
